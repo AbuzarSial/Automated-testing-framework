@@ -1,0 +1,19 @@
+{
+  "version": "2.24.1",
+  "plugins": {
+    "allure-cucumberjs": {
+      "results": "reports/allure-results",
+      "links": {
+        "issue": "https://github.com/your-org/your-repo/issues/%s",
+        "tms": "https://github.com/your-org/your-repo/tasks/%s"
+      }
+    }
+  },
+  "report": {
+    "language": "en",
+    "tmsPattern": "https://github.com/your-org/your-repo/tasks/%s",
+    "issuePattern": "https://github.com/your-org/your-repo/issues/%s"
+  }
+}
+
+

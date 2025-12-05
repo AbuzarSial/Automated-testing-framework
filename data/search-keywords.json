@@ -1,0 +1,32 @@
+{
+  "validKeywords": [
+    {
+      "keyword": "laptop",
+      "expectedMessage": "Search results",
+      "resultCount": "at least 1"
+    },
+    {
+      "keyword": "smartphone",
+      "expectedMessage": "Search results",
+      "resultCount": "at least 1"
+    },
+    {
+      "keyword": "headphones",
+      "expectedMessage": "Search results",
+      "resultCount": "at least 1"
+    }
+  ],
+  "invalidKeywords": [
+    {
+      "keyword": "nonexistentxyz123",
+      "expectedMessage": "No results found",
+      "resultCount": "0"
+    },
+    {
+      "keyword": "",
+      "expectedMessage": "Please enter a search",
+      "resultCount": "0"
+    }
+  ]
+}
+

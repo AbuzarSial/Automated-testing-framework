@@ -1,0 +1,7 @@
+username,password,expected_result
+testuser@example.com,TestPassword123!,Welcome back
+admin@example.com,AdminPass456!,Welcome back
+invalid@example.com,WrongPassword,Invalid username or password
+locked@example.com,TestPassword123!,Account is locked
+
+

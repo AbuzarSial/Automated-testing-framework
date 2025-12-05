@@ -1,0 +1,57 @@
+{
+  "contactForm": {
+    "valid": [
+      {
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "subject": "Inquiry",
+        "message": "This is a test message",
+        "expectedResult": "Thank you for your message"
+      },
+      {
+        "name": "Jane Smith",
+        "email": "jane@example.com",
+        "subject": "Support",
+        "message": "Need help",
+        "expectedResult": "Thank you for your message"
+      }
+    ],
+    "invalid": [
+      {
+        "name": "",
+        "email": "john@example.com",
+        "subject": "",
+        "message": "Test message",
+        "expectedResult": "Please fill in all required fields"
+      },
+      {
+        "name": "John Doe",
+        "email": "invalid-email",
+        "subject": "Inquiry",
+        "message": "Test message",
+        "expectedResult": "Please enter a valid email address"
+      }
+    ]
+  },
+  "registrationForm": {
+    "valid": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "password": "SecurePass123!",
+      "confirmPassword": "SecurePass123!",
+      "phone": "1234567890"
+    },
+    "invalid": {
+      "passwordMismatch": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "john.doe@example.com",
+        "password": "SecurePass123!",
+        "confirmPassword": "DifferentPass456!",
+        "expectedResult": "Passwords do not match"
+      }
+    }
+  }
+}
+

@@ -1,0 +1,40 @@
+{
+  "name": "sqe_final_project",
+  "version": "1.0.0",
+  "description": "Web UI Test Automation Framework with Playwright, Cucumber.js, and Allure Reporting",
+  "main": "index.js",
+  "scripts": {
+    "server": "node server.js",
+    "verify": "node scripts/verify-framework.js",
+    "test": "cucumber-js features/**/*.feature --require support/world.js --require step-definitions/hooks.js --require 'step-definitions/**/*.js'",
+    "test:headed": "cucumber-js features/**/*.feature --require support/world.js --require step-definitions/hooks.js --require 'step-definitions/**/*.js' --world-parameters '{\"headed\":true}'",
+    "test:chrome": "cucumber-js features/**/*.feature --require support/world.js --require step-definitions/hooks.js --require 'step-definitions/**/*.js' --world-parameters '{\"browser\":\"chromium\"}'",
+    "test:firefox": "cucumber-js features/**/*.feature --require support/world.js --require step-definitions/hooks.js --require 'step-definitions/**/*.js' --world-parameters '{\"browser\":\"firefox\"}'",
+    "test:webkit": "cucumber-js features/**/*.feature --require support/world.js --require step-definitions/hooks.js --require 'step-definitions/**/*.js' --world-parameters '{\"browser\":\"webkit\"}'",
+    "test:smoke": "cucumber-js features/**/*.feature --require support/world.js --require step-definitions/hooks.js --require 'step-definitions/**/*.js' --tags '@smoke'",
+    "test:dry-run": "cucumber-js features/**/*.feature --require support/world.js --require step-definitions/hooks.js --require 'step-definitions/**/*.js' --dry-run",
+    "report:generate": "npx allure generate reports/allure-results --clean -o reports/allure-report",
+    "report:open": "npx allure open reports/allure-report",
+    "report:serve": "npx allure serve reports/allure-results"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "allure",
+    "test-automation",
+    "e2e-testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.1.0",
+    "@playwright/test": "^1.40.0",
+    "allure-commandline": "^2.24.1",
+    "allure-cucumberjs": "^2.9.2",
+    "csv-parser": "^3.0.0",
+    "mysql2": "^3.15.3",
+    "redis": "^4.7.1",
+    "xlsx": "^0.18.5"
+  }
+}

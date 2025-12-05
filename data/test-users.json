@@ -1,0 +1,39 @@
+{
+  "validUsers": [
+    {
+      "username": "testuser@example.com",
+      "password": "TestPassword123!",
+      "expectedResult": "Welcome back"
+    },
+    {
+      "username": "admin@example.com",
+      "password": "AdminPass456!",
+      "expectedResult": "Welcome back"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "invalid@example.com",
+      "password": "WrongPassword",
+      "expectedResult": "Invalid username or password"
+    },
+    {
+      "username": "locked@example.com",
+      "password": "TestPassword123!",
+      "expectedResult": "Account is locked"
+    }
+  ],
+  "emptyCredentials": [
+    {
+      "username": "",
+      "password": "TestPassword123!",
+      "expectedResult": "Username is required"
+    },
+    {
+      "username": "testuser@example.com",
+      "password": "",
+      "expectedResult": "Password is required"
+    }
+  ]
+}
+
